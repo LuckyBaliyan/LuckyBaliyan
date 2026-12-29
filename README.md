@@ -60,6 +60,12 @@
   <img width="15" />
   <img src="https://cdn.simpleicons.org/gsap/0AE448" height="40" alt="gsap logo" title="GSAP" />
   <img width="15" />
+  <img src="https://cdn.simpleicons.org/threedotjs/888888" height="40" alt="three.js logo" title="Three.js" />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/antigravity/antigravity-original.svg" height="40" alt="antigravity logo" title="Google Antigravity" />
+  <img width="15" />
+  <img src="https://img.shields.io/badge/Google_Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white" height="40" alt="google stitch badge" />
+  <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" title="PostgreSQL" />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis logo" title="Redis" />

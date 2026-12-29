@@ -11,7 +11,7 @@
 
 ###
 
-<p align="left">✨ Creating stuff since 2023  <br>📚 Currently working around Genrative/Agentic AI <br>🎓 Education: Bachelor’s in Computer Science (4th Year) | CGPA: 9.4  <br>💡 Interests: Problem Solving, Data Structures & Creative Web Development  <br>🎲 Fun fact: I enjoy turning complex logic into smooth, interactive UI experiences</p>
+<p align="left">✨ Creating stuff since 2023  <br>📚 Currently working around Generative/Agentic AI <br>🎓 Education: Bachelor’s in Computer Science (4th Year) | CGPA: 9.4  <br>💡 Interests: Problem Solving, Data Structures & Creative Web Development  <br>🎲 Fun fact: I enjoy turning complex logic into smooth, interactive UI experiences</p>
 
 ###
 
@@ -55,6 +55,28 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/appwrite/appwrite-original.svg" height="40" alt="appwrite logo"  />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
+  <img width="15" />
+  <img src="https://cdn.simpleicons.org/framer/0055FF" height="40" alt="framer motion logo" title="Framer Motion" />
+  <img width="15" />
+  <img src="https://cdn.simpleicons.org/gsap/0AE448" height="40" alt="gsap logo" title="GSAP" />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" title="PostgreSQL" />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis logo" title="Redis" />
+  <img width="15" />
+  <img src="https://cdn.simpleicons.org/qdrant/DC244C" height="40" alt="qdrant logo" title="Qdrant (vector DB)" />
+  <img width="15" />
+  <img src="https://cdn.simpleicons.org/milvus/00A1EA" height="40" alt="milvus logo" title="Milvus (vector DB)" />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/langchain-color.svg" height="40" alt="langchain logo" title="LangChain" />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/langgraph-color.svg" height="40" alt="langgraph logo" title="LangGraph" />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg" height="40" alt="gemini logo" title="Gemini" />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/huggingface-color.svg" height="40" alt="hugging face logo" title="Hugging Face" />
+  <img width="15" />
+  <img src="https://cdn.simpleicons.org/ollama/888888" height="40" alt="ollama logo" title="Ollama" />
 </div>
 
 ###
@@ -67,7 +89,7 @@
   <a href="https://www.instagram.com/luckybaliyan3507/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
   </a>
-  <a href="baliyanlucky85@gmail.com" target="_blank">
+  <a href="mailto:baliyanlucky85@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo"  />
   </a>
   <a href="https://dribbble.com/lucky-baliyan" target="_blank">

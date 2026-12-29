@@ -92,17 +92,26 @@
   <a href="mailto:baliyanlucky85@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo"  />
   </a>
-  <a href="https://dribbble.com/lucky-baliyan" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Dribbble&logo=dribbble&label=&color=EA4C89&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="dribbble logo"  />
+  <a href="https://www.linkedin.com/in/lucky-baliyan-67b487299/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
   </a>
   <a href="https://www.hackerrank.com/profile/baliyanlucky85" target="_blank">
     <img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="hackerrank logo"  />
   </a>
-  <a href="https://www.linkedin.com/in/lucky-baliyan-67b487299/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
+  <a href="https://leetcode.com/u/YOUR_LEETCODE_ID/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LeetCode&logo=leetcode&label=&color=FFA116&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="leetcode logo"  />
   </a>
-  <a href="https://www.facebook.com/luckybaliyan7196/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="facebook logo"  />
+  <a href="https://codeforces.com/profile/YOUR_CODEFORCES_ID" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Codeforces&logo=codeforces&label=&color=1F8ACB&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="codeforces logo"  />
+  </a>
+  <a href="https://www.codechef.com/users/YOUR_CODECHEF_ID" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=CodeChef&logo=codechef&label=&color=5B4638&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="codechef logo"  />
+  </a>
+  <a href="https://www.geeksforgeeks.org/user/YOUR_GFG_ID/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=GeeksforGeeks&logo=geeksforgeeks&label=&color=2F8D46&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="geeksforgeeks logo"  />
+  </a>
+  <a href="https://www.awwwards.com/YOUR_AWWWARDS_ID/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Awwwards&logo=awwwards&label=&color=222222&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="awwwards logo"  />
   </a>
 </div>
 

@@ -30,7 +30,7 @@
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
   <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" height="40" alt="materialui logo"  />
+  <img src="https://cdn.simpleicons.org/shadcnui/888888" height="40" alt="shadcn/ui logo" title="shadcn/ui" />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
   <img width="15" />
@@ -61,7 +61,7 @@
   <img src="https://cdn.simpleicons.org/gsap/0AE448" height="40" alt="gsap logo" title="GSAP" />
   <img width="15" />
   <img src="https://cdn.simpleicons.org/threedotjs/888888" height="40" alt="three.js logo" title="Three.js" />
-  <img width="15" />
+  <img width="14" />
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/antigravity/antigravity-original.svg" height="40" alt="antigravity logo" title="Google Antigravity" />
   <img width="15" />
   <img src="https://img.shields.io/badge/Google_Stitch-4285F4?style=for-the-badge&logo=google&logoColor=white" height="40" alt="google stitch badge" />
